@@ -1,0 +1,6 @@
+build/
+debug.keystore
+config.env
+.DS_Store
+*.iml
+.idea/
